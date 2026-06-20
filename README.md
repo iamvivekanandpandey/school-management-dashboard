@@ -43,7 +43,7 @@ streamlit run app.py
 ```
 ## Live Demo
 
-https://your-app-url.streamlit.app
+https://iamvivekanandpandey-school-management-dashboard-app-l1gx8c.streamlit.app/
 
 ## Future Improvements
 
