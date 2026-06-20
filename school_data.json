@@ -1,0 +1,44 @@
+{
+    "students": [
+        {
+            "name": "veer",
+            "age": 23,
+            "email": "veer@gmail.com",
+            "roll_no": "45",
+            "grades": {
+                "maths": 99.0,
+                "english": 89.0
+            }
+        },
+        {
+            "name": "aman",
+            "age": 24,
+            "email": "aman@gamil.com",
+            "roll_no": "33",
+            "grades": {}
+        },
+        {
+            "name": "vir",
+            "age": 22,
+            "email": "vir@gmail.com",
+            "roll_no": "44",
+            "grades": {}
+        }
+    ],
+    "teachers": [
+        {
+            "name": "raj",
+            "age": 34,
+            "email": "raj@gmail.com",
+            "subject": "physics",
+            "emp_id": "02"
+        },
+        {
+            "name": "bir",
+            "age": 56,
+            "email": "bir@gmail.com",
+            "subject": "maths",
+            "emp_id": "01"
+        }
+    ]
+}
