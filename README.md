@@ -25,15 +25,15 @@ A Streamlit-based School Management System built using Python, OOP, JSON, and St
 
 ### Dashboard
 
-(Add Screenshot Here)
+![Dashboard](screenshots/dashboard.png)
 
 ### Students
 
-(Add Screenshot Here)
+![Dashboard](screenshots/dashboard.png)
 
 ### Analytics
 
-(Add Screenshot Here)
+![Dashboard](screenshots/dashboard.png)
 
 ## Installation
 
@@ -41,6 +41,9 @@ A Streamlit-based School Management System built using Python, OOP, JSON, and St
 pip install -r requirements.txt
 streamlit run app.py
 ```
+## Live Demo
+
+https://your-app-url.streamlit.app
 
 ## Future Improvements
 
