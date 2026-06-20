@@ -29,11 +29,11 @@ A Streamlit-based School Management System built using Python, OOP, JSON, and St
 
 ### Students
 
-![Dashboard](screenshots/dashboard.png)
+![Dashboard](screenshots/students.png)
 
-### Analytics
+### Teachers
 
-![Dashboard](screenshots/dashboard.png)
+![Dashboard](screenshots/teachers.png)
 
 ## Installation
 
